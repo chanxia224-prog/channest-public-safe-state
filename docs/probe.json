@@ -1,10 +1,10 @@
 {
-  "probe_id": "5065ea7c247ab24e35a9fc1477032901",
-  "nonce": "f9e0819d8e83e22c5dc8e4ad502d00ee",
-  "generated_at": "2026-11-30T15:45:14.272Z",
-  "bridge_version": "f6922a13b7d27f37",
-  "state_payload_hash": "ed0c412aeb921d99539ee2136ba98f26e5fbcd48c7d482fa997c76dd741cb3ae",
-  "state_file_sha256": "ed61bbe2c31761b025bbf3472c26cdd9214f308f0d1389bedb6eeeae0f1a5ef8",
+  "probe_id": "c1eccccc2061265a39306dd43004e358",
+  "nonce": "6604c8755183fa583d8a3932dd2fe06a",
+  "generated_at": "2026-12-01T06:10:08.045Z",
+  "bridge_version": "2a0a81719291cb69",
+  "state_payload_hash": "aee070c3cecbb7187b48fb272fe4bfc282a88660fc52341dafc485c984fe6eb3",
+  "state_file_sha256": "96bf7175752e93595a841b438717602ba65de8ed5a79db1e3a1d1bbe86a9ce98",
   "freshness_threshold_seconds": 900,
   "instruction": "请迟复述 nonce，并从 state.json 验证 payload_hash、两个 age_seconds、两个 freshness"
 }
